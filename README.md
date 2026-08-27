@@ -1,5 +1,7 @@
 # minidb
 
+[![CI](https://github.com/KRISH123no/minidb/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/minidb/actions/workflows/ci.yml)
+
 A relational database engine written from scratch in Python, with no dependencies. It parses SQL,
 plans it, and runs it against its own on-disk storage: slotted pages for tables, a B+ tree for
 indexes.
