@@ -2,12 +2,15 @@
 
 [![CI](https://github.com/KRISH123no/minidb/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/minidb/actions/workflows/ci.yml)
 
-A relational database engine written from scratch in Python, with no dependencies. It parses SQL,
-plans it, and runs it against its own on-disk storage: slotted pages for tables, a B+ tree for
-indexes.
+![minidb choosing an index and running a join](assets/demo.svg)
 
-The point is not to replace SQLite. The point is that every layer a real engine has is here and
-visible — you can read a query's journey from text to bytes on disk in about 2,900 lines.
+**A working database, built from nothing.** You give it SQL; it parses the text, works out a
+sensible way to run the query, and reads bytes off a disk layout it created itself. No SQLite
+underneath, no dependencies at all — the storage engine, the B+ tree, the query planner and the
+executor are all in this repository.
+
+Every layer a real database has is here and small enough to read: you can follow one query from
+text to bytes on disk in about 2,900 lines.
 
 ```
 SQL text
